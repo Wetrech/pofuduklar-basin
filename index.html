@@ -85,6 +85,11 @@ img{height:auto}
 .mail{font:800 clamp(20px,2.4vw,28px) "Baloo 2",sans-serif;color:#fff;overflow-wrap:anywhere}
 footer{font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.trailer{background:var(--night2);padding-top:0}
+.trailer .wrap{max-width:1000px}
+.trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:22px;background:#000;box-shadow:0 0 0 3px var(--orange)}
+.trailer p{color:#e7defc;margin:12px 0 0;font-size:15px}
+.trailer a{color:#fff}
 @media(max-width:900px){.hero .wrap,.about,.safe .wrap{grid-template-columns:minmax(0,1fr)}.facts,.kit{grid-template-columns:repeat(2,minmax(0,1fr))}.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.top nav{display:none}.lang{margin-left:auto}}
 @media(max-width:560px){.feats,.safe ul{grid-template-columns:minmax(0,1fr)}.top img.logo{height:38px}.patch{transform:none}}
 </style>
@@ -94,6 +99,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap">
     <img class="logo" id="logo" src="logo-tr.png" alt="Pofuduklar" width="177" height="46">
     <nav>
+      <a href="#fragman"><span lang="tr">Fragman</span><span lang="en">Trailer</span></a>
       <a href="#bilgiler"><span lang="tr">Bilgiler</span><span lang="en">Facts</span></a>
       <a href="#oyun"><span lang="tr">Oyun</span><span lang="en">The game</span></a>
       <a href="#aileler"><span lang="tr">Aileler için</span><span lang="en">For families</span></a>
@@ -118,6 +124,13 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       </div>
       <p class="meta"><span lang="tr">Ücretsiz · iPhone, iPad ve Android · Türkçe ve İngilizce</span><span lang="en">Free · iPhone, iPad and Android · English and Turkish</span></p>
     </div>
+  </div>
+</section>
+
+<section class="trailer band" id="fragman">
+  <div class="wrap">
+    <video id="trailer" controls preload="metadata" playsinline poster="fragman-tr-kapak.jpg" src="fragman-tr.mp4"></video>
+    <p><span lang="tr">Fragman, 42 sn. </span><span lang="en">Trailer, 42 s. </span><a id="trailer-dl" href="fragman-tr.mp4" download><span lang="tr">MP4 indir</span><span lang="en">Download MP4</span></a></p>
   </div>
 </section>
 
@@ -233,6 +246,9 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     document.getElementById('logo-kit').src = logo;
     document.getElementById('logo-dl').href = logo;
     document.getElementById('priv').href = 'https://wetrech.github.io/pofuduklar-gizlilik/' + (l === 'en' ? 'en.html' : '');
+    const tv = document.getElementById('trailer'), tl = l === 'en' ? 'en' : 'tr';
+    if (!tv.src.endsWith('fragman-' + tl + '.mp4')) { tv.src = 'fragman-' + tl + '.mp4'; tv.poster = 'fragman-' + tl + '-kapak.jpg'; }
+    document.getElementById('trailer-dl').href = 'fragman-' + tl + '.mp4';
     try { localStorage.setItem('pofu-lang', l); } catch (e) {}
   }
   let start = 'tr';
