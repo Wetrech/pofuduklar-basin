@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pofuduklar Basın Kiti</title>
+<meta name="description" content="Pofuduklar: Pelüş Savaşı / Pofuduks: Plush Battle basın kiti: bilgiler, görseller, logo ve iletişim.">
+<link rel="icon" href="ikon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a children's game, cheerful but tidy enough for a journalist
+   IDEA the game's own toy-box: felt panels with stitched edges, the store art's four colour fields
+   PICTURE the rocket key art, large, framed like a stitched felt patch
+   COLOUR night purple ground band, cream felt panels, orange / blue / green / lilac as section fields
+   TYPE Baloo 2 (rounded, like the logo) + Nunito
+   LAYOUT laptop: logo bar, hero art left 58% with name, line and store buttons right; phone: art, then text, then buttons */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#17112b);--ink:light-dark(#2a1d4a,#f4eeff);--soft:light-dark(#5d4f7d,#c9bde8);--panel:light-dark(#ffffff,#231a3e);--line:light-dark(#e6dcf3,#3a2e5e);--night:#2b1d5c;--night2:#3d2a7a;--orange:#f07c28;--blue:#2f7be0;--green:#4f9a35;--lilac:#9a7fd6;--cream:#fff1dc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+html:not(.en) body [lang=en]{display:none}
+html.en body [lang=tr]{display:none}
+img{height:auto}
+.top{background:var(--night);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 14px);padding-bottom:14px}
+.top .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.top img.logo{height:46px;width:auto}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;font-weight:700}
+.top nav a{text-decoration:none;opacity:.9}
+.top nav a:hover{opacity:1;text-decoration:underline}
+.lang{display:flex;border:2px dashed rgba(255,255,255,.55);border-radius:999px;overflow:hidden}
+.lang button{font:800 14px Nunito,sans-serif;color:#fff;background:none;border:0;padding:8px 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--orange)}
+.hero{background:linear-gradient(var(--night),var(--night2));color:#fff;padding-top:clamp(20px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.patch{background:var(--cream);padding:10px;border-radius:26px;box-shadow:0 0 0 3px var(--orange);outline:3px dashed rgba(255,255,255,.7);outline-offset:-14px;transform:rotate(-1.2deg)}
+.patch img{display:block;width:100%;border-radius:18px;aspect-ratio:1024/500;object-fit:cover}
+.hero h1{font-size:clamp(40px,5.4vw,66px)}
+.hero .tag{font-size:clamp(18px,1.8vw,21px);color:#e7defc;margin:14px 0 22px;max-width:30em}
+.stores{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 20px;border-radius:16px;font:800 17px Nunito,sans-serif;text-decoration:none;color:#fff;background:#111;border:2px solid rgba(255,255,255,.35)}
+.btn small{display:block;font-weight:600;font-size:12px;opacity:.85;line-height:1}
+.btn svg{width:24px;height:24px;flex:none}
+.btn:hover{background:#000;border-color:#fff}
+.meta{margin-top:18px;font-size:15px;color:#d8ccf6}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.fact{background:var(--panel);border:2px dashed var(--line);border-radius:18px;padding:16px 18px}
+.fact b{display:block;font-size:14px;color:var(--soft);font-weight:700}
+.fact span{display:block;font-weight:800;font-size:17px;line-height:1.35;margin-top:4px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about p{margin:0 0 14px}
+.lead{font-size:20px;font-weight:700}
+.els{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+.els span{display:inline-flex;align-items:center;gap:6px;background:var(--panel);border:2px dashed var(--line);border-radius:999px;padding:4px 12px 4px 6px;font-weight:800;font-size:15px}
+.els img{width:28px;height:28px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.feat{border-radius:22px;overflow:hidden;background:var(--panel);border:2px solid var(--line)}
+.feat a{display:block}
+.feat img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.feat div{padding:14px 16px 16px}
+.feat p{margin:6px 0 0;color:var(--soft);font-size:16px}
+.safe{background:var(--green);color:#fff}
+.safe .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+.safe ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.safe li{background:rgba(255,255,255,.14);border:2px dashed rgba(255,255,255,.5);border-radius:16px;padding:14px 16px;font-weight:700;line-height:1.4}
+.safe li b{display:block;font-family:"Baloo 2",sans-serif;font-size:20px}
+.safe p{color:#eaf6e3}
+.kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.kit a{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--panel);border:2px dashed var(--line);border-radius:18px;padding:12px;font-weight:800;font-size:15px}
+.kit a:hover{border-color:var(--orange)}
+.kit .im{height:110px;display:grid;place-items:center;border-radius:12px;background:var(--night)}
+.kit .im img{max-height:96px;width:auto;max-width:92%}
+.kit .im.cover img{max-height:none;height:110px;width:100%;object-fit:cover;border-radius:12px}
+.kit small{color:var(--soft);font-weight:600}
+.zip{display:inline-flex;margin-top:22px;background:var(--orange);color:#fff;text-decoration:none;font:800 18px Nunito,sans-serif;padding:14px 22px;border-radius:16px;min-height:52px;align-items:center}
+.contact{background:var(--blue);color:#fff}
+.contact .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.contact p{margin:8px 0 0;color:#e3eeff}
+.mail{font:800 clamp(20px,2.4vw,28px) "Baloo 2",sans-serif;color:#fff;overflow-wrap:anywhere}
+footer{font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:900px){.hero .wrap,.about,.safe .wrap{grid-template-columns:minmax(0,1fr)}.facts,.kit{grid-template-columns:repeat(2,minmax(0,1fr))}.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.top nav{display:none}.lang{margin-left:auto}}
+@media(max-width:560px){.feats,.safe ul{grid-template-columns:minmax(0,1fr)}.top img.logo{height:38px}.patch{transform:none}}
+</style>
+</head>
+<body>
+<header class="top band">
+  <div class="wrap">
+    <img class="logo" id="logo" src="logo-tr.png" alt="Pofuduklar" width="177" height="46">
+    <nav>
+      <a href="#bilgiler"><span lang="tr">Bilgiler</span><span lang="en">Facts</span></a>
+      <a href="#oyun"><span lang="tr">Oyun</span><span lang="en">The game</span></a>
+      <a href="#aileler"><span lang="tr">Aileler için</span><span lang="en">For families</span></a>
+      <a href="#gorseller"><span lang="tr">Görseller</span><span lang="en">Assets</span></a>
+      <a href="#iletisim"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button id="b-tr" aria-pressed="true">TR</button><button id="b-en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div class="patch"><img src="ana-gorsel-1024x500.jpg" alt="Pelüş tilki, penguen ve baykuş bir roketle uçuyor" width="1024" height="500"></div>
+    <div>
+      <h1><span lang="tr">Pofuduklar: Pelüş Savaşı</span><span lang="en">Pofuduks: Plush Battle</span></h1>
+      <p class="tag"><span lang="tr">Gece olunca pelüşler canlanır ve oyuncak silahlarla evin her köşesinde sıra tabanlı bir nişan savaşına girer. Kan yok, pamuk var!</span><span lang="en">At night the plushies come to life and fight a turn-based aiming battle with toy weapons all around the house. No blood, just cotton!</span></p>
+      <div class="stores">
+        <a class="btn" href="https://apps.apple.com/app/id6832203682"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8C7 7.4 5.6 8.3 4.8 9.7c-1.6 2.8-.4 6.9 1.2 9.1.8 1.1 1.7 2.3 2.8 2.3 1.1 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.7zM14.2 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg><span><small lang="tr">İndir</small><small lang="en">Download on the</small>App Store</span></a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pofuduklar.game"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 2.3 13.4 12l-9.8 9.7c-.3-.2-.5-.6-.5-1.1V3.4c0-.5.2-.9.5-1.1z"/><path fill="#fbbc04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.9 2.2c1.1.6 1.1 1.8 0 2.4z"/><path fill="#ea4335" d="M16.8 15.4 13.4 12l-9.8 9.7c.4.3.9.3 1.5 0z"/><path fill="#4285f4" d="M16.8 8.6 5.1 1.9c-.6-.3-1.1-.3-1.5.1L13.4 12z"/></svg><span><small lang="tr">Şimdi edinin</small><small lang="en">Get it on</small>Google Play</span></a>
+      </div>
+      <p class="meta"><span lang="tr">Ücretsiz · iPhone, iPad ve Android · Türkçe ve İngilizce</span><span lang="en">Free · iPhone, iPad and Android · English and Turkish</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="bilgiler">
+  <div class="wrap">
+    <h2><span lang="tr">Bilgiler</span><span lang="en">Fact sheet</span></h2>
+    <div class="facts">
+      <div class="fact"><b lang="tr">Geliştirici</b><b lang="en">Developer</b><span>Wetrech Studio</span></div>
+      <div class="fact"><b lang="tr">Çıkış</b><b lang="en">Release</b><span lang="tr">App Store: Kasım 2026<br>Google Play: 30 Kasım 2026</span><span lang="en">App Store: November 2026<br>Google Play: 30 November 2026</span></div>
+      <div class="fact"><b lang="tr">Platformlar</b><b lang="en">Platforms</b><span lang="tr">iPhone, iPad, Android telefon ve tablet</span><span lang="en">iPhone, iPad, Android phones and tablets</span></div>
+      <div class="fact"><b lang="tr">Fiyat</b><b lang="en">Price</b><span lang="tr">Ücretsiz; isteğe bağlı görünüm satın alımları</span><span lang="en">Free; optional cosmetic purchases</span></div>
+      <div class="fact"><b lang="tr">Tür</b><b lang="en">Genre</b><span lang="tr">Sıra tabanlı nişan ve strateji</span><span lang="en">Turn-based aiming and strategy</span></div>
+      <div class="fact"><b lang="tr">Oyuncu</b><b lang="en">Players</b><span lang="tr">Tek kişi; aynı cihazda 2–4 kişi; çevrim içi oda</span><span lang="en">Single player; 2–4 on one device; online rooms</span></div>
+      <div class="fact"><b lang="tr">Yaş derecesi</b><b lang="en">Age rating</b><span>App Store 9+ · Google Play 3+</span></div>
+      <div class="fact"><b lang="tr">Diller</b><b lang="en">Languages</b><span lang="tr">Türkçe, İngilizce</span><span lang="en">Turkish, English</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="oyun" style="padding-top:0">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <h2><span lang="tr">Oyun</span><span lang="en">The game</span></h2>
+        <p class="lead" style="margin-top:14px"><span lang="tr">Pelüşünü seç, rüzgârı oku, sapan gibi geri çek ve fırlat.</span><span lang="en">Pick your plushie, read the wind, pull back like a slingshot and let go.</span></p>
+        <div class="els"><span><img src="el-water.png" alt=""><i lang="tr">Su</i><i lang="en">Water</i></span><span><img src="el-fire.png" alt=""><i lang="tr">Ateş</i><i lang="en">Fire</i></span><span><img src="el-earth.png" alt=""><i lang="tr">Toprak</i><i lang="en">Earth</i></span><span><img src="el-air.png" alt=""><i lang="tr">Hava</i><i lang="en">Air</i></span></div>
+      </div>
+      <div>
+        <p lang="tr">Pofuduklar, pelüş oyuncakların çocuk odasında, banyoda, mutfakta ve gece bahçesinde oyuncak silahlarla yarıştığı, sevimli ve sıra tabanlı bir nişan oyunu. 15 pelüş, eşit güçte dört element ve her elementin kendi oyuncakları var. Haritalar atışlarla şekil değiştirir.</p>
+        <p lang="tr">Aileler internetsiz Evde kipinde tek cihazda 2–4 kişi oynar. Çocuklar sonunda patron bekleyen dört bölümlük Macera'yı keşfeder. Arkadaşlar Dünya'da 4 simgeli bir oda koduyla buluşur. Nişan dokunmatik ekran için tasarlandı: ekranın sağında istediğin yere bas, geri çek; yön ve güç pelüşün üstünde görünür, küçük parmaklar için bir iptal köşesi de var.</p>
+        <p lang="en">Pofuduks is a cute turn-based aiming game in which plush toys battle with toy weapons across the playroom, the bathroom, the kitchen and the night garden. There are 15 plushies, four equally strong elements, each with its own toys, and maps that change shape as shots land.</p>
+        <p lang="en">Families play 2–4 players on one device in At Home mode with no internet. Kids explore a four-chapter Adventure with a boss at the end of each chapter. Friends meet in World rooms with a 4-symbol code. Aiming is built for touch: press anywhere on the right and pull back; direction and power show on your plushie, with a cancel corner for little fingers.</p>
+      </div>
+    </div>
+    <div class="feats" id="feats"></div>
+  </div>
+</section>
+
+<section class="safe band" id="aileler">
+  <div class="wrap">
+    <div>
+      <h2><span lang="tr">Aileler için</span><span lang="en">For families</span></h2>
+      <p lang="tr">Oyun çocuklar ve ebeveynler düşünülerek yapıldı. Güç satılmaz; her görünüm oynayarak da kazanılır.</p>
+      <p lang="en">The game is built with children and parents in mind. No power is sold; every look can also be earned by playing.</p>
+    </div>
+    <ul>
+      <li><b lang="tr">Sohbet yok</b><b lang="en">No chat</b><span lang="tr">Çevrim içi maçlarda yalnız hazır ifadeler.</span><span lang="en">Only preset emotes in online matches.</span></li>
+      <li><b lang="tr">Hazır isimler</b><b lang="en">Names from a list</b><span lang="tr">Oyuncu adları sabit bir listeden seçilir.</span><span lang="en">Player names come from a fixed list.</span></li>
+      <li><b lang="tr">Ebeveyn kapısı</b><b lang="en">Parent gate</b><span lang="tr">Satın alma ve çevrim içi oyundan önce.</span><span lang="en">Before purchases and online play.</span></li>
+      <li><b lang="tr">Takip yok</b><b lang="en">No tracking</b><span lang="tr">Kişiselleştirilmiş reklam ya da izleme yok.</span><span lang="en">No personalised ads, no tracking.</span></li>
+      <li><b lang="tr">Reklam isteğe bağlı</b><b lang="en">Optional ad only</b><span lang="tr">Yalnız maç ödülünü ikiye katlamak için; Evde maçlarında reklam yok.</span><span lang="en">Only to double a match reward; no ads in At Home matches.</span></li>
+      <li><b lang="tr">Herkese uygun</b><b lang="en">Accessible</b><span lang="tr">Solak düzeni, büyük yazı seçeneği, sayıyla gösterilen can.</span><span lang="en">Left-handed layout, large text option, health shown as numbers.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="gorseller">
+  <div class="wrap">
+    <h2><span lang="tr">Görseller ve logo</span><span lang="en">Assets and logo</span></h2>
+    <p style="color:var(--soft);margin:10px 0 0"><span lang="tr">Haberlerde ve incelemelerde serbestçe kullanılabilir. Yukarıdaki ekran görüntülerine tıklayınca 1920×1080 boyutu açılır.</span><span lang="en">Free to use in news and reviews. Click any screenshot above for the 1920×1080 file.</span></p>
+    <div class="kit">
+      <a href="ana-gorsel-1024x500.jpg"><span class="im cover"><img src="ana-gorsel-1024x500.jpg" alt=""></span><span lang="tr">Ana görsel</span><span lang="en">Key art</span><small>1024 × 500 JPG</small></a>
+      <a href="kadro-1024x500.jpg"><span class="im cover"><img src="kadro-1024x500.jpg" alt=""></span><span lang="tr">Pelüş kadrosu</span><span lang="en">Plush cast</span><small>1024 × 500 JPG</small></a>
+      <a href="ikon-1024.png"><span class="im"><img src="ikon-256.png" alt="" style="border-radius:22px"></span><span lang="tr">Uygulama simgesi</span><span lang="en">App icon</span><small>1024 × 1024 PNG</small></a>
+      <a href="logo-tr.png" id="logo-dl"><span class="im"><img src="logo-tr.png" alt="" id="logo-kit"></span><span lang="tr">Logo (Türkçe)</span><span lang="en">Logo (English)</span><small lang="tr">Şeffaf PNG</small><small lang="en">Transparent PNG</small></a>
+    </div>
+    <a class="zip" href="pofuduklar-basin-kiti.zip"><span lang="tr">Basın kitinin tamamını indir (ZIP)</span><span lang="en">Download the full press kit (ZIP)</span></a>
+  </div>
+</section>
+
+<section class="contact band" id="iletisim">
+  <div class="wrap">
+    <div>
+      <h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
+      <p lang="tr">Basın, inceleme kodu ve iş birliği için yazın.</p>
+      <p lang="en">Write to us for press, review codes and collaborations.</p>
+    </div>
+    <a class="mail" href="mailto:habbe.uygulama@outlook.com">habbe.uygulama@outlook.com</a>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap">
+    <span>© 2026 Wetrech Studio</span>
+    <span><a href="https://wetrech.github.io/pofuduklar-gizlilik/" id="priv"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const shots = [
+    ['1-aksiyon', 'Nişan al, fırlat', 'Rüzgârı oku, roketi gönder; geri tepme pelüşü savurur.', 'Aim and launch', 'Read the wind and send the rocket; the recoil sends you flying.'],
+    ['6-evde', 'Aynı ekranda dört kişi', 'Evde kipinde ailece, internetsiz ve reklamsız.', 'Four players, one screen', 'At Home mode for the whole family, offline and ad-free.'],
+    ['7-macera', 'Macera', 'Dört bölüm, her bölümün sonunda bir patron.', 'Adventure', 'Four chapters, each with a boss at the end.'],
+    ['2-kadro', 'Dört element, eşit güç', 'Su, ateş, toprak, hava: takımını kur.', 'Four elements, equal power', 'Water, fire, earth, air: build your team.'],
+    ['4-oyuncaklar', 'Oyuncak çantası', 'Her elementin kendi oyuncakları ve özel oyuncaklar.', 'The toy bag', 'Each element has its own toys, plus special ones.'],
+    ['5-dunya', 'Arkadaşlarla Dünya', 'Oda kur, 4 simgeli kodu paylaş.', 'World with friends', 'Make a room and share the 4-symbol code.']
+  ];
+  const root = document.documentElement;
+  const grid = document.getElementById('feats');
+  function render(l) {
+    grid.innerHTML = shots.map(s => {
+      const t = l === 'en' ? s[3] : s[1], p = l === 'en' ? s[4] : s[2];
+      return '<article class="feat"><a href="' + l + '-' + s[0] + '.jpg"><img loading="lazy" src="' + l + '-' + s[0] + '-k.jpg" alt="' + t + '" width="960" height="540"></a><div><h3>' + t + '</h3><p>' + p + '</p></div></article>';
+    }).join('');
+    root.classList.toggle('en', l === 'en');
+    root.lang = l;
+    document.getElementById('b-tr').setAttribute('aria-pressed', l !== 'en');
+    document.getElementById('b-en').setAttribute('aria-pressed', l === 'en');
+    const logo = 'logo-' + (l === 'en' ? 'en' : 'tr') + '.png';
+    document.getElementById('logo').src = logo;
+    document.getElementById('logo').alt = l === 'en' ? 'Pofuduks' : 'Pofuduklar';
+    document.getElementById('logo-kit').src = logo;
+    document.getElementById('logo-dl').href = logo;
+    document.getElementById('priv').href = 'https://wetrech.github.io/pofuduklar-gizlilik/' + (l === 'en' ? 'en.html' : '');
+    try { localStorage.setItem('pofu-lang', l); } catch (e) {}
+  }
+  let start = 'tr';
+  try { start = localStorage.getItem('pofu-lang') || ''; } catch (e) {}
+  if (location.hash === '#en') start = 'en';
+  else if (location.hash === '#tr') start = 'tr';
+  else if (!start) start = (navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+  render(start);
+  document.getElementById('b-tr').addEventListener('click', () => render('tr'));
+  document.getElementById('b-en').addEventListener('click', () => render('en'));
+}
+</script>
+</body>
+</html>
